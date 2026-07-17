@@ -61,26 +61,6 @@ cd chaveiro-jl
 
 Abra o arquivo index.html no navegador ou use uma extensão como Live Server no VS Code.
 
-📞 Sobre a loja
-Endereço: Av. Prof. Luiz Ignácio Anhaia Mello, 5441 - Vila Graciosa, São Paulo - SP
-WhatsApp: (11) 95065-1853
-Instagram: @chaveirojlpapelaria
-Avaliação Google: ⭐ 4,8/5.0 (54 avaliações)
-
-🕐 Horário de funcionamento
-Serviço	Horário
-🏪 Loja Física	Segunda a Sábado, 09h às 20h
-🔑 Chaveiro	24 horas, todos os dias
-
-🛠️ Serviços oferecidos
-Abertura de portas 24h (residenciais e automotivas)
-Confecção de chaves
-Chaveiro automotivo
-Fechaduras e cadeados
-Papelaria completa
-Xerox e impressão
-Conserto de roupas
-Bazar e utilidades
 
 📝 Licença
 Este projeto foi desenvolvido sob medida para a Chaveiro J.L & Papelaria.
