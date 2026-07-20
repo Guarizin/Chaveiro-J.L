@@ -6,11 +6,6 @@ Site institucional desenvolvido para a **Chaveiro J.L & Papelaria**, referência
 
 ---
 
-## 📸 Preview
-
-![Preview do site](https://via.placeholder.com/1200x600/0a0a0a/f5c518?text=Chaveiro+J.L+%26+Papelaria)
-
----
 
 ## ✨ Funcionalidades
 
